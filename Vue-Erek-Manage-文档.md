@@ -1,4 +1,3 @@
-简体中文 | [English](./README.en.md)
 # Vue-Erek-Manage
 
 ![](https://img.shields.io/badge/vue-2.5.2-blue.svg)
